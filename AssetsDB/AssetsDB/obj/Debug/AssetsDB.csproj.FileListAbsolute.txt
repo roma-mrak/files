@@ -1,0 +1,11 @@
+C:\Users\Antoh\source\repos\AssetsDB\AssetsDB\obj\Debug\AssetsDB.csproj.AssemblyReference.cache
+C:\Users\Antoh\source\repos\AssetsDB\AssetsDB\obj\Debug\AssetsDB.LoginForm.resources
+C:\Users\Antoh\source\repos\AssetsDB\AssetsDB\obj\Debug\AssetsDB.MainForm.resources
+C:\Users\Antoh\source\repos\AssetsDB\AssetsDB\obj\Debug\AssetsDB.Properties.Resources.resources
+C:\Users\Antoh\source\repos\AssetsDB\AssetsDB\obj\Debug\AssetsDB.csproj.GenerateResource.cache
+C:\Users\Antoh\source\repos\AssetsDB\AssetsDB\obj\Debug\AssetsDB.csproj.CoreCompileInputs.cache
+C:\Users\Antoh\source\repos\AssetsDB\AssetsDB\bin\Debug\AssetsDB.exe.config
+C:\Users\Antoh\source\repos\AssetsDB\AssetsDB\bin\Debug\AssetsDB.exe
+C:\Users\Antoh\source\repos\AssetsDB\AssetsDB\bin\Debug\AssetsDB.pdb
+C:\Users\Antoh\source\repos\AssetsDB\AssetsDB\obj\Debug\AssetsDB.exe
+C:\Users\Antoh\source\repos\AssetsDB\AssetsDB\obj\Debug\AssetsDB.pdb
